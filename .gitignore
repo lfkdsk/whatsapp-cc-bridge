@@ -1,0 +1,13 @@
+node_modules/
+.env*
+*.log
+*.tgz
+*.sock
+.DS_Store
+auth/
+state/
+group.json
+status.json
+.claude/
+.codex/
+.mcp.json

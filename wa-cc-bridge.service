@@ -1,0 +1,14 @@
+[Unit]
+Description=WhatsApp CC Bridge
+ConditionPathExists=%h/.local/state/whatsapp-cc-bridge/group.json
+[Service]
+ExecStart=%h/.local/bin/wa-cc-bridge serve
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+EnvironmentFile=-%h/.config/wa-cc-bridge.env
+UMask=0077
+NoNewPrivileges=yes
+LimitCORE=0
+Restart=on-failure
+RestartSec=15
+[Install]
+WantedBy=default.target
